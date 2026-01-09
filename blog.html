@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs</title>
+    <link rel="stylesheet" href="blog.css">
+    <link rel="shortcut icon" href="img/logo2.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        ::selection {
+            background-color: #000000;
+            color: #fff;
+        }
+
+        nav {
+            z-index: 1;
+            position: fixed;
+            top: 0;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.682);
+            backdrop-filter: blur(2px);
+        }
+
+        nav img {
+            height: 50px;
+        }
+
+        nav h2 {
+            display: flex;
+            align-items: center;
+            font-size: 2rem;
+            color: transparent;
+            -webkit-text-stroke: 1px;
+            -webkit-text-stroke-color: rgb(248, 200, 78);
+        }
+
+        nav ul {
+            height: 100px;
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            list-style: none;
+        }
+
+        nav ul a {
+            font-size: 15px;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            text-transform: uppercase;
+            padding: 1.5vh 1.5vw;
+            border-radius: 20px;
+            transition: all .5s;
+            border: 2px solid rgb(248, 200, 78);
+        }
+
+        nav ul a:hover {
+            color: rgb(248, 200, 78);
+        }
+
+        .events {
+            height: 120%;
+            width: 100%;
+        }
+
+        .events h2 {
+            margin-top: 15vh;
+            font-weight: lighter;
+            width: fit-content;
+            border: 2.5px solid rgb(248, 200, 78);
+            border-radius: 5px;
+            position: relative;
+            left: 44%;
+            padding: 1vh 1vw;
+        }
+
+        .events .select {
+            color: rgb(248, 200, 78);
+        }
+
+        .events .container {
+            display: flex;
+            justify-content: space-between;
+            height: 60%;
+            width: 100%;
+        }
+
+        .events .container .left {
+            width: 55%;
+            overflow: hidden;
+        }
+
+        .events .left img {
+            height: 500px;
+            padding: 5vh 5vw;
+        }
+
+        .events .container .right {
+            width: 45%;
+            padding: 4vh 5vw;
+        }
+
+        .events .container .right h1 {
+            text-align: center;
+        }
+
+        .events .container .right ul li {
+            font-size: .8rem;
+            color: gray;
+            line-height: 7vh;
+            background-color: gainsboro;
+            list-style: none;
+            transition: all .3s;
+        }
+
+        .events .container .right ul li:hover {
+            cursor: pointer;
+            color: rgb(246, 182, 22);
+        }
+
+        .events .container .right i {
+            color: rgb(246, 182, 22);
+            padding: 1vh .5vw;
+            font-size: 1rem;
+        }
+
+        .events .container-1 {
+            display: flex;
+            justify-content: space-between;
+            height: 60%;
+            width: 100%;
+        }
+
+        .events .container-1 .left-1 {
+            width: 45%;
+            overflow: hidden;
+        }
+
+        .events .left-1 img {
+            height: 500px;
+            padding: 5vh 5vw;
+        }
+
+        .events .container-1 .right-1 {
+            width: 55%;
+            padding: 8vh 0vw;
+        }
+
+        .events .container-1 .right-1 .box-1 h4 {
+            font-size: 2rem;
+            position: relative;
+            text-align: center;
+        }
+
+        .events .container-1 .right-1 .box-1 p {
+            line-height: 3.6vh;
+        }
+
+        .events h3 {
+            font-weight: lighter;
+            width: fit-content;
+            border: 2.5px solid rgb(248, 200, 78);
+            position: relative;
+            left: 35%;
+            border-radius: 5px;
+            padding: 1vh 1vw;
+        }
+
+        .events p {
+            text-align: center;
+            font-weight: lighter;
+            width: 90%;
+            color: gray;
+            border-radius: 5px;
+            position: relative;
+            left: 5%;
+            padding-bottom: 5vh;
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav>
+        <h2><img src="img/logo2.png" alt="">Historica</h2>
+        <ul>
+            <a href="index.html">
+                <li>Home</li>
+            </a>
+            <a href="about.html">
+                <li>About Us</li>
+            </a>
+            <a href="events.html">
+                <li>Events</li>
+            </a>
+            <a href="blog.html">
+                <li>Blogs</li>
+            </a>
+            <a href="login.php">
+                <li>Login</li>
+            </a>
+        </ul>
+    </nav>
+    <div class="events">
+        <h2>Blog <span class="select">POST</span></h2>
+        <div class="container">
+            <div class="left">
+                <img src="https://images.unsplash.com/photo-1711511133330-be89782a4447?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+            </div>
+            <div class="right">
+                <div class="box">
+                    <h1>Categories</h1>
+                    <br>
+                    <ul>
+                        <li><i class="ri-eye-line"></i> Taj Mahal</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Red Fort</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Qutub Minar</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Hampi</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Khajuraho Temples</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Fatehpur Sikri</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="container-1">
+            <div class="left-1">
+                <img src="https://images.unsplash.com/photo-1686284683753-720623b24512?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+            </div>
+            <div class="right-1">
+                <div class="box-1">
+                    <h4>Red Fort – <span class="select">Delhi</span></h4>
+                    <br>
+                    <p>The Red Fort, located in the heart of Delhi, is one of India's most iconic historical monuments.
+                        Built by the Mughal Emperor Shah Jahan in 1638, it served as the main residence of the Mughal
+                        emperors for nearly 200 years. The fort is named for its massive red sandstone walls, which
+                        stretch over 2 kilometers and stand as a proud symbol of India’s rich Mughal heritage.
+                        The architecture of the Red Fort is a blend of Persian, Timurid, and Indian styles, showcasing
+                        the grandeur of the Mughal era. The fort complex includes several magnificent structures, such
+                        as the Diwan-i-Aam (Hall of Public Audience), Diwan-i-Khas (Hall of Private Audience), Rang
+                        Mahal, and Moti Masjid. These buildings are adorned with delicate marble inlay work, intricate
+                        carvings, and beautiful gardens, reflecting the artistic excellence of the time.
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="container-1">
+            <div class="left-1">
+                <img src="https://imgs.search.brave.com/r_wJdZXitQFkeroD7OERnTdFlZ_S9oFW1IACaRLBcAc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzAwLzUyLzEzLzA0/LzM2MF9GXzUyMTMw/NDA5XzJPeUxBQWd1/dmUyMUdZUFozdW9s/cUpCM2JoZlZCZEgz/LmpwZw"
+                    alt="">
+            </div>
+            <div class="right-1">
+                <div class="box-1">
+                    <h4>Fatehpur Sikri - <span class="select">Agra in Uttar Pradesh</span></h4>
+                    <br>
+                    <p>Fatehpur Sikri is a historic city located near Agra in Uttar Pradesh, India. Built in the 16th
+                        century by the Mughal Emperor Akbar, it served as the capital of the Mughal Empire for about 14
+                        years. This architectural marvel is a UNESCO World Heritage Site and stands as a testament to
+                        the artistic and cultural brilliance of the Mughal era.
+                        The city was founded in 1571 by Akbar to honor the Sufi saint Sheikh Salim Chishti, who had
+                        predicted the birth of his heir, Jahangir. Akbar named the city Fatehpur Sikri, meaning “City of
+                        Victory,” after his military success in Gujarat. Despite its grandeur, the city was later
+                        abandoned due to water shortages and political reasons, but it remains one of the finest
+                        examples of Mughal architecture.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container-1">
+            <div class="left-1">
+                <img src="https://imgs.search.brave.com/2iIBSS8L4zFQFb-UhAOuAF6yN4Jujz75vQ32MqIdlvg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/d29ybGRhdGxhcy5j/b20vci93MTIwMC91/cGxvYWQvZTUvMGUv/NWYvc2h1dHRlcnN0/b2NrLTEyMjMyMjY0/My5qcGc"
+                    alt="">
+            </div>
+            <div class="right-1">
+                <div class="box-1">
+                    <h4>Mysore Palace – <span class="select">Karnataka</span></h4>
+                    <br>
+                    <p>The Mysore Palace, also known as the Amba Vilas Palace, is one of the most magnificent royal
+                        residences in India. Located in the city of Mysuru (formerly Mysore) in Karnataka, it was the
+                        official residence of the Wadiyar dynasty, who ruled the Kingdom of Mysore for over 500 years.
+                        The palace is a splendid example of Indo-Saracenic architecture, with elements of Hindu, Muslim,
+                        Rajput, and Gothic styles.
+                        The current structure of the Mysore Palace was commissioned in 1897 and completed in 1912 after
+                        a fire destroyed the old wooden palace. Designed by the British architect Henry Irwin, the
+                        palace is constructed with fine grey granite and pink domes, and it features ornate arches,
+                        towering columns, and intricately carved wooden doors.
+                        One of the key highlights of the palace is the Durbar Hall, which has a richly decorated ceiling
+                        and beautiful stained-glass windows. </p>
+                </div>
+            </div>
+        </div>
+        <div class="container-1">
+            <div class="left-1">
+                <img src="https://images.unsplash.com/photo-1677211352662-30e7775c7ce8?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+            </div>
+            <div class="right-1">
+                <div class="box-1">
+                    <h4>Konark Sun Temple - <span class="select">Odisha</span></h4>
+                    <br>
+                    <p>The Konark Sun Temple, located in the state of Odisha, is one of India’s most majestic and
+                        historically significant temples. Built in the 13th century by King Narasimhadeva I of the
+                        Eastern Ganga dynasty, the temple is dedicated to Surya, the Sun God. This architectural marvel
+                        is a UNESCO World Heritage Site and is admired globally for its unique design, symbolism, and
+                        craftsmanship.
+                        The temple is designed in the shape of a colossal chariot with twelve intricately carved wheels
+                        on either side, drawn by seven magnificent horses. These wheels also serve as sundials, and the
+                        temple's orientation allows the first rays of the sun to strike the main entrance — a tribute to
+                        the Sun God. The sheer size and detail of the temple reflect the advanced knowledge of
+                        astronomy, art, and engineering possessed by the artisans of that era.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container-1">
+            <div class="left-1">
+                <img src="https://imgs.search.brave.com/njHhc9oGOCUsSIG5-JNbgQFlkEhGXvInTWCGL8TVaF8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kZWlo/NDN5bTUzd2lmLmNs/b3VkZnJvbnQubmV0/L2FuZWd1bmRpLWZv/cnQtaGFtcGkta2Fy/bmF0YWthLWluZGlh/LXNodXR0ZXJzdG9j/a18xOTQ3NTI2MjUu/anBnXzYzMGRmMTkx/MzEuanBn"
+                    alt="">
+            </div>
+            <div class="right-1">
+                <div class="box-1">
+                    <h4>Hampi – <span class="select">Karnataka</span></h4>
+                    <br>
+                    <p>Hampi, located in the Indian state of Karnataka, is one of the most remarkable historical sites
+                        in the country. Once the capital of the Vijayanagara Empire, Hampi was a thriving cultural and
+                        economic center during the 14th to 16th centuries. Today, it is a UNESCO World Heritage Site and
+                        attracts thousands of visitors each year who come to witness the grandeur of its ancient ruins.
+                        Spread over a vast landscape of granite hills, boulders, and lush valleys, Hampi is famous for
+                        its temples, palaces, and market streets that reflect the advanced architecture and urban
+                        planning of the Vijayanagara period. Among its most iconic structures is the Virupaksha Temple,
+                        dedicated to Lord Shiva, which continues to be an active place of worship. Another architectural
+                        gem is the Vittala Temple, known for its intricately carved stone chariot and musical pillars
+                        that produce musical notes when tapped.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container-1">
+            <div class="left-1">
+                <img src="https://imgs.search.brave.com/SJ38-n5LKCVXZn3Fc92VZcQKF9gw5hNn5PSsR1b7FaA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvNTY2/NTc1NDA1L3Bob3Rv/L2toYWp1cmFoby10/ZW1wbGUtbWFkaHlh/LXByYWRlc2guanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPW1t/WTJSZTMxdWI0MUFj/WjJVNDFZZU8yX2Qy/TFgtX05ieGRURUlD/TEU5dzQ9"
+                    alt="">
+            </div>
+            <div class="right-1">
+                <div class="box-1">
+                    <h4>Khajuraho Temples – <span class="select">Madhya Pradesh</span></h4>
+                    <br>
+                    <p>The Khajuraho Temples, located in the state of Madhya Pradesh, are a group of Hindu and Jain
+                        temples renowned for their exceptional architectural beauty and intricate sculptures. These
+                        temples were built between the 10th and 12th centuries during the Chandela dynasty, a period
+                        known for its cultural flourishing. The Khajuraho Group of Monuments is a UNESCO World Heritage
+                        Site and is considered one of India's greatest artistic achievements.
+                        The temples are famous for their elaborate and sensual carvings that depict not only gods and
+                        goddesses but also scenes of daily life, nature, and mythology. The sculptures are known for
+                        their depiction of human emotions and relationships, including themes of love, beauty, and
+                        eroticism. These carvings have earned Khajuraho a reputation as a place of celebration of life
+                        and love.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container-1">
+            <div class="left-1">
+                <img src="https://imgs.search.brave.com/esgcUvAloG4cr62cVXJqGrPL8V6AyzEvXCygP3x7Xys/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/bm9ibGVob3VzZXRv/dXJzLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNC8wMi9X/aGF0LUFyZS1BamFu/dGEtQW5kLUVsbG9y/YS1DYXZlcy1BbmQt/aXRzLVNvLUZhbW91/cy5qcGc"
+                    alt="">
+            </div>
+            <div class="right-1">
+                <div class="box-1">
+                    <h4>Ajanta and Ellora Caves – <span class="select">Maharashtra</span></h4>
+                    <br>
+                    <p>The Ajanta and Ellora Caves, located in the state of Maharashtra, are two of the most significant
+                        archaeological sites in India. Both cave complexes are known for their stunning rock-cut
+                        architecture, exquisite murals, and sculptures that provide a glimpse into India's rich
+                        religious and cultural history. These caves are also UNESCO World Heritage Sites and are among
+                        the finest examples of ancient Indian art and architecture.
+                        The Ajanta Caves, which date back to the 2nd century BCE to 6th century CE, are a collection of
+                        29 Buddhist caves carved into a hillside along the Waghora River. The caves are famous for their
+                        wall paintings that depict stories from the Jataka tales, illustrating the life and teachings of
+                        the Buddha. These murals are vibrant and detailed, providing insights into the religious and
+                        social life of ancient India.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container-1">
+            <div class="left-1">
+                <img src="https://images.unsplash.com/photo-1667849521371-e78b4d603076?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+            </div>
+            <div class="right-1">
+                <div class="box-1">
+                    <h4>Gateway of India – <span class="select">Mumbai, Maharashtra</span></h4>
+                    <br>
+                    <p>The Gateway of India, located in Mumbai, Maharashtra, is one of the most iconic landmarks in
+                        India. Built in 1924, this magnificent archway was erected to commemorate the visit of King
+                        George V and Queen Mary to India in 1911, marking the beginning of the British monarchy’s formal
+                        presence in India. The structure stands proudly at the waterfront of the Arabian Sea and is a
+                        symbol of Mumbai's colonial past and India's eventual independence.
+                        Designed by the Scottish architect George Wittet, the Gateway of India combines elements of
+                        Hindu, Muslim, and Western architectural styles, reflecting the cultural fusion of India during
+                        the colonial era. The design is primarily influenced by Indo-Saracenic architecture, featuring a
+                        grand, 26-meter-high arch made of yellow basalt and concrete. The gateway is adorned with
+                        intricate carvings and motifs, including symbols of the Hindu, Muslim, and colonial styles,
+                        showcasing the rich diversity of India.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

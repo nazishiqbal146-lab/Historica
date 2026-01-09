@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="shortcut icon" href="img/logo2.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        ::selection {
+            background-color: #000000;
+            color: #fff;
+        }
+
+        nav {
+            z-index: 1;
+            position: fixed;
+            top: 0;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.682);
+            backdrop-filter: blur(2px);
+        }
+
+        nav img {
+            height: 50px;
+        }
+
+        nav h2 {
+            display: flex;
+            align-items: center;
+            font-size: 2rem;
+            color: transparent;
+            -webkit-text-stroke: 1px;
+            -webkit-text-stroke-color: rgb(248, 200, 78);
+        }
+
+        nav ul {
+            height: 100px;
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            list-style: none;
+        }
+
+        nav ul a {
+            font-size: 15px;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            text-transform: uppercase;
+            padding: 1.5vh 1.5vw;
+            border-radius: 20px;
+            transition: all .5s;
+            border: 2px solid rgb(248, 200, 78);
+        }
+
+        nav ul a:hover {
+            color: rgb(248, 200, 78);
+        }
+
+        .about h2 {
+            margin-top: 15vh;
+            font-weight: lighter;
+            width: fit-content;
+            border: 2.5px solid rgb(248, 200, 78);
+            border-radius: 5px;
+            position: relative;
+            left: 38%;
+            padding: 1vh 1vw;
+        }
+
+        .about .select {
+            color: rgb(248, 200, 78);
+        }
+
+        .about .container {
+            display: flex;
+            justify-content: space-between;
+            height: 60%;
+            width: 100%;
+        }
+        
+        .about .container .left {
+            width: 50%;
+            overflow: hidden;
+            padding: 0vh 5vw;
+        }
+
+        .about .left img {
+            height: 421px;
+            position: relative;
+            top: 60px;
+        }
+
+        .about .container .right {
+            width: 50%;
+            padding: 12vh 5vw;
+        }
+
+        .about .right h1 {
+            color: #333333;
+        }
+
+        .about .right p {
+            color: grey;
+            line-height: 2.5vh;
+            width: 100%;
+            margin-top: 3vh;
+        }
+
+        .right h3 {
+            font-weight: lighter;
+        }
+
+        .about .bottom-about {
+            height: 30%;
+            width: 100%;
+            background-color: rgb(246, 182, 22);
+        }
+
+        .about .bottom-about .boxes {
+            padding: 6vh 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .about .bottom-about .box-1 {
+            padding: 4vh 1vw;
+            text-align: center;
+            height: 220px;
+            background-color: white;
+            width: 280px;
+        }
+
+        .about .bottom-about .box-1 i {
+            color: #fff;
+            padding: 1vh .5vw;
+            background-color: rgb(246, 182, 22);
+            font-size: 2.5rem;
+        }
+
+        .about .bottom-about .box-1 p {
+            font-weight: bold;
+            color: #333333;
+            font-size: 2rem;
+            padding-top: 4vh;
+        }
+
+        .about .bottom-about .box-1 h1 {
+            /* padding-top: 2vh; */
+            color: goldenrod;
+            font-size: 1.2rem;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .about .bottom-about-2 {
+            height: 70%;
+        }
+
+        .about .bottom-about-2 h4 {
+            font-size: 1.5rem;
+            font-weight: lighter;
+            width: fit-content;
+            border: 2.5px solid rgb(248, 200, 78);
+            border-radius: 5px;
+            position: relative;
+            top: 50px;
+            left: 42.4%;
+            padding: 1vh 1vw;
+        }
+
+        .about .bottom-about-2 .box {
+            margin-top: 8vh;
+            padding: 5vh 6vw;
+            height: 550px;
+            /* width: 100%; */
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 2.5rem;
+        }
+
+        .about .bottom-about-2 .box .boxes {
+            height: 200px;
+            width: 200px;
+        }
+
+        .about .bottom-about-2 .box .boxes h3 {
+            width: 100%;
+            font-family: serif;
+            font-size: 1.3rem;
+            z-index: 1;
+            position: relative;
+            bottom: 40%;
+            left: 4.5%;
+            color: #fff;
+            text-align: center;
+        }
+
+        .about .bottom-about-2 .box .boxes img {
+            display: flex;
+            align-items: center;
+            height: 150px;
+            width: 220px;
+            border-radius: 5px;
+            transition: all .3s;
+            filter: brightness(50%);
+        }
+
+        .footer {
+            padding: 5vh 2vw;
+            height: 400px;
+            width: 100%;
+            background-color: #222222;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer p {
+            font-family: 'Times New Roman', Times, serif;
+            color: #b3b0b0;
+            width: 100%;
+            font-size: 1.4rem;
+        }
+
+        .footer h1 {
+            font-weight: lighter;
+            color: rgb(248, 200, 78);
+        }
+
+        .footer h2 {
+            display: flex;
+            align-items: center;
+            font-size: 2rem;
+            color: transparent;
+            -webkit-text-stroke: 1px;
+            -webkit-text-stroke-color: rgb(248, 200, 78);
+        }
+
+        .footer .left {
+            padding: 5vh 4vw;
+            width: 60%;
+        }
+
+        .footer .right {
+            text-align: center;
+            width: 40%;
+            margin: auto;
+        }
+
+        .footer .right a {
+            color: #fff;
+            padding: 1vh 1.5vw;
+            width: fit-content;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 20px;
+            transition: all .5s;
+        }
+
+        .footer .right a:hover {
+            color: rgb(250, 193, 4);
+        }
+
+        .footer .right .pages {
+            width: fit-content;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            line-height: 8vh;
+            text-align: start;
+            padding-left: 2vw;
+        }
+
+        .footer .right .pages i {
+            color: rgb(250, 193, 4);
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h2><img src="img/logo2.png" alt="">Historica</h2>
+        <ul>
+            <a href="index.html">
+                <li>Home</li>
+            </a>
+            <a href="about.html">
+                <li>About Us</li>
+            </a>
+            <a href="events.html">
+                <li>Events</li>
+            </a>
+            <a href="blog.html">
+                <li>Blogs</li>
+            </a>
+            <a href="login.php">
+                <li>Login</li>
+            </a>
+        </ul>
+    </nav>
+    <div class="about">
+        <h2>Welcome To Our <span class="select">About</span></h2>
+        <div class="container">
+            <div class="left">
+                <img src="https://imgs.search.brave.com/2pMwEYycL0F5wvQllTHyzAOzy1rzsdFi94B1Xan_iAM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zbWFy/dGhpc3Rvcnkub3Jn/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIy/LzAzL1Rhal9NYWhh/bF9BZ3JhX0luZGlh/X2VkaXQyLTg3MHg1/NzIuanBlZw" alt="">
+            </div>
+            <div class="right">
+                <h1>Taj Mahal - <span class="select">Agra, Uttar Pradesh</span></h1>
+                <p>The Taj Mahal, located in Agra, Uttar Pradesh, is one of the most iconic monuments in the world and a symbol of eternal love. Built by the Mughal Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal, the Taj Mahal is a masterpiece of Mughal architecture and a UNESCO World Heritage Site.
+
+                    Construction of the Taj Mahal began in 1632 and was completed in 1653. It involved the efforts of thousands of artisans, architects, and laborers. The monument is made primarily of white marble, sourced from Makrana in Rajasthan. Its elegant dome, symmetrical minarets, and intricate inlay work of semi-precious stones give it a unique charm that captivates millions of visitors every year.
+                    
+                    The central structure houses the tombs of Shah Jahan and Mumtaz Mahal. Surrounding the mausoleum are vast gardens in the Persian Charbagh style, a reflecting pool, a mosque, and a guesthouse. The Taj Mahal is not just an architectural wonder but also a symbol of India's rich history, blending elements of Persian, Islamic, and Indian styles.</p>
+            </div>
+        </div>
+        <div class="bottom-about">
+            <div class="boxes">
+                <div class="box-1">
+                    <i class="ri-earth-fill"></i>
+                    <p>7890+</p>
+                    <h1>Favourite Visitors</h1>
+                </div>
+                <div class="box-1">
+                    <i class="ri-stack-fill"></i>
+                    <p>78</p>
+                    <h1>Our Venus</h1>
+                </div>
+                <div class="box-1">
+                    <i class="ri-vip-crown-fill"></i>
+                    <p>95</p>
+                    <h1>Years Passed</h1>
+                </div>
+                <div class="box-1">
+                    <i class="ri-medal-fill"></i>
+                    <p>258</p>
+                    <h1>Wining Awards</h1>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-about-2">
+            <h4>About Our <span class="select">Venus</span></h4>
+            <div class="box">
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/emIBro8gCys0aM5k4nZZo7lApUNXNQxPfmLcCZ0CloA/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5hcmNoaXRlY3R1/cmFsZGlnZXN0LmNv/bS9waG90b3MvNjdh/Y2JjZTNlMDU1N2Jj/NjlkNzUwMzQ3L21h/c3Rlci93XzE2MDAs/Y19saW1pdC9HZXR0/eUltYWdlcy01Mzgx/NDUxOTQuanBn" alt="">
+                    <h3>Taj Mahal</h3>
+                </div>
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/O7uGB9WFxUHe_dVdOeIO0hrCR3g1PF0AGBXvDlzIf4g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTc5/OTgzNDgwL3Bob3Rv/L3JlZC1mb3J0Lmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz1t/eHRuVTVra3FfT3JK/S2YwRDZRYnRKRFlf/RFVrekpmQWt4S2ZR/NkliRncwPQ" alt="">
+                    <h3>Red Fort</h3>
+                </div>
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/hW594H4-bHlnFraUZH58PXbWl83FxaqCaRTzbvZuU_A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzAxLzU3LzY5Lzg5/LzM2MF9GXzE1NzY5/ODk3Nl9qQzRqRXRP/Y0pvYWt3SFhvRk5M/andkaHRpdk11RXZX/bi5qcGc" alt="">
+                    <h3>Qutub Minar</h3>
+                </div>
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/njHhc9oGOCUsSIG5-JNbgQFlkEhGXvInTWCGL8TVaF8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kZWlo/NDN5bTUzd2lmLmNs/b3VkZnJvbnQubmV0/L2FuZWd1bmRpLWZv/cnQtaGFtcGkta2Fy/bmF0YWthLWluZGlh/LXNodXR0ZXJzdG9j/a18xOTQ3NTI2MjUu/anBnXzYzMGRmMTkx/MzEuanBn" alt="">
+                    <h3>Hampi</h3>
+                </div>
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/SJ38-n5LKCVXZn3Fc92VZcQKF9gw5hNn5PSsR1b7FaA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvNTY2/NTc1NDA1L3Bob3Rv/L2toYWp1cmFoby10/ZW1wbGUtbWFkaHlh/LXByYWRlc2guanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPW1t/WTJSZTMxdWI0MUFj/WjJVNDFZZU8yX2Qy/TFgtX05ieGRURUlD/TEU5dzQ9" alt="">
+                    <h3>Khajuraho Temples</h3>
+                </div>
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/rLEUZCSJCUXZanzQ0yXkdqJaWi_uoxNeKVqKwMHKPTs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHJpcHNhdnZ5LmNv/bS90aG1iL18ycnk1/cE1rOEc2dVRiMnBQ/RFVSNUhFa01TND0v/MTUwMHgwL2ZpbHRl/cnM6bm9fdXBzY2Fs/ZSgpOm1heF9ieXRl/cygxNTAwMDApOnN0/cmlwX2ljYygpL0dl/dHR5SW1hZ2VzLTY5/MjE0MjI0OC00MTc1/YmFlNzQ4MzU0MTBk/OGFkNjMwYmU5Y2Qy/MmUyMy5qcGc" alt="">
+                    <h3>Fatehpur Sikri</h3>
+                </div>
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/L9NS7t-qOVg0EWPXJ9-lBkwuUq3st8y_F5mkNBSjFSI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHJpcHNhdnZ5LmNv/bS90aG1iLzB2TXk1/NGVhSHVCQXZaTUZf/NmdwZHV5OF9RTT0v/MTUwMHgwL2ZpbHRl/cnM6bm9fdXBzY2Fs/ZSgpOm1heF9ieXRl/cygxNTAwMDApOnN0/cmlwX2ljYygpL0dl/dHR5SW1hZ2VzLTQ2/OTg2OTY0MC02YzI5/YjFmOGY3NTU0ZGFh/OTA5NGQ2YjVmMzlh/ODM5YS5qcGc" alt="">
+                    <h3>Ajanta and Ellora Caves</h3>
+                </div>
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/DWCaWhD-EEwkbRAFrXtp3l0Mf2azZvg3dLlTK1c1eTI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c2F2YWFyaS5jb20v/YmxvZy93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMi8xMC9Lb25h/cmtfU3VuX1RlbXBs/ZV8tX05vcnRoX1Np/ZGVfVmlld18xMXpv/bi0xMDI0eDY4NS5q/cGc" alt="">
+                    <h3>Konark Sun Temple</h3>
+                </div>
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/02LgWUtaBLTkyQcRFjqvDlFbpBXw7_ejLm3EG6eo21o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy82/LzYwL015c29yZV9Q/YWxhY2UsX0luZGlh/XyhwaG90b18tX0pp/bV9Bbmthbl9EZWth/KS5qcGc" alt="">
+                    <h3>Mysore Palace</h3>
+                </div>
+                <div class="boxes">
+                    <img src="https://imgs.search.brave.com/40JqPWa2BB8SrKep6XfN90DkAR1_TH0KR544PWcYPVQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHJhd2VsbC5pbi9h/ZG1pbi9pbWFnZXMv/dXBsb2FkLzk1NTk4/MDE0NE11bWJhaV9H/YXRld2F5X0luZGlh/X01haW4uanBn" alt="">
+                    <h3>Gateway of India</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="left">
+            <h2><img src="img/logo2.png" alt="">Historica</h2>
+            <br>
+            <p>Flying away on a wing and a prayer. Who the it be? Believe it or not its just me. A man is born he's a
+                man of means. Then along come two they got nothin' but their jeans. But we the got diff'rent strokes
+                Believe it or not its just me.</p>
+        </div>
+        <div class="right">
+            <h1>Explore guide</h1>
+            <br>
+            <div class="pages">
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="index.html">Home</a></div>
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="about.html">About</a>
+                </div>
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="events.html">Events</a>
+                </div>
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="blogs.html">Blogs</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <link rel="shortcut icon" href="img/logo2.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        ::selection {
+            background-color: #000000;
+            color: #fff;
+        }
+
+        nav {
+            z-index: 1;
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.682);
+            backdrop-filter: blur(2px);
+        }
+
+        nav img {
+            height: 50px;
+        }
+
+        nav h2 {
+            display: flex;
+            align-items: center;
+            font-size: 2rem;
+            color: transparent;
+            -webkit-text-stroke: 1px;
+            -webkit-text-stroke-color: rgb(248, 200, 78);
+        }
+
+        nav ul {
+            height: 100px;
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            list-style: none;
+        }
+
+        nav ul a {
+            font-size: 15px;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            text-transform: uppercase;
+            padding: 1.5vh 1.5vw;
+            border-radius: 20px;
+            transition: all .5s;
+            border: 2px solid rgb(248, 200, 78);
+        }
+
+        nav ul a:hover {
+            color: rgb(248, 200, 78);
+        }
+
+        .events {
+            height: 120%;
+            width: 100%;
+            /* background-color: red; */
+        }
+
+        .events h2 {
+            margin-top: 4vh;
+            font-weight: lighter;
+            width: fit-content;
+            border: 2.5px solid rgb(248, 200, 78);
+            border-radius: 5px;
+            position: relative;
+            left: 40%;
+            padding: 1vh 1vw;
+        }
+
+        .events .select {
+            color: rgb(248, 200, 78);
+        }
+
+        .events .container {
+            display: flex;
+            justify-content: center;
+            height: 60%;
+            width: 100%;
+        }
+
+        .events .container .left {
+            width: 55%;
+            overflow: hidden;
+        }
+
+        .events .left img {
+            height: 500px;
+            padding: 5vh 5vw;
+        }
+
+        .events .container .right {
+            width: 45%;
+            padding: 4vh 5vw;
+        }
+
+        .events .container .right h1 {
+            text-align: center;
+        }
+
+        .events .container .right ul li {
+            font-size: .8rem;
+            color: gray;
+            line-height: 7vh;
+            background-color: gainsboro;
+            list-style: none;
+            transition: all .3s;
+        }
+
+        .events .container .right ul li:hover {
+            cursor: pointer;
+            color: rgb(246, 182, 22);
+        }
+
+        .events .container .right i {
+            color: rgb(246, 182, 22);
+            padding: 1vh .5vw;
+            font-size: 1rem;
+        }
+
+        .events h3 {
+            font-weight: lighter;
+            width: fit-content;
+            border: 2.5px solid rgb(248, 200, 78);
+            border-radius: 5px;
+            position: relative;
+            left: 38%;
+            padding: 1vh 1vw;
+        }
+
+        .events p {
+            text-align: center;
+            font-weight: lighter;
+            width: 90%;
+            color: gray;
+            border-radius: 5px;
+            position: relative;
+            left: 5%;
+        }
+
+        .footer {
+            padding: 5vh 2vw;
+            height: 400px;
+            width: 100%;
+            background-color: #222222;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer p {
+            font-family: 'Times New Roman', Times, serif;
+            color: #b3b0b0;
+            width: 100%;
+            font-size: 1.4rem;
+        }
+
+        .footer h1 {
+            font-weight: lighter;
+            color: rgb(248, 200, 78);
+        }
+
+        .footer h2 {
+            display: flex;
+            align-items: center;
+            font-size: 2rem;
+            color: transparent;
+            -webkit-text-stroke: 1px;
+            -webkit-text-stroke-color: rgb(248, 200, 78);
+        }
+
+        .footer .left {
+            padding: 5vh 4vw;
+            width: 60%;
+        }
+
+        .footer .right {
+            text-align: center;
+            width: 40%;
+            margin: auto;
+        }
+
+        .footer .right a {
+            color: #fff;
+            padding: 1vh 1.5vw;
+            width: fit-content;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 20px;
+            transition: all .5s;
+        }
+
+        .footer .right a:hover {
+            color: rgb(250, 193, 4);
+        }
+
+        .footer .right .pages {
+            width: fit-content;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            line-height: 8vh;
+            text-align: start;
+            padding-left: 2vw;
+        }
+
+        .footer .right .pages i {
+            color: rgb(250, 193, 4);
+            font-size: 1.5rem;
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav>
+        <h2><img src="img/logo2.png" alt="">Historica</h2>
+        <ul>
+            <a href="index.html">
+                <li>Home</li>
+            </a>
+            <a href="about.html">
+                <li>About Us</li>
+            </a>
+            <a href="events.html">
+                <li>Events</li>
+            </a>
+            <a href="blog.html">
+                <li>Blogs</li>
+            </a>
+            <a href="login.php">
+                <li>Login</li>
+            </a>
+        </ul>
+    </nav>
+    <div class="events">
+        <h2>Welcome To Our <span class="select">Events</span></h2>
+        <div class="container">
+            <div class="left">
+                <img src="https://images.unsplash.com/photo-1650747857310-c359fd3ee5c5?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="">
+            </div>
+            <div class="right">
+                <div class="box">
+                    <h1>Categories</h1>
+                    <br>
+                    <ul>
+                        <li><i class="ri-eye-line"></i> Taj Mahal</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Red Fort</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Qutub Minar</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Hampi</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Khajuraho Temples</li>
+                        <hr>
+                        <li><i class="ri-eye-line"></i> Fatehpur Sikri</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <h3>
+            A New Classical Art In <span class="select">Indian History</span></h3>
+        <br>
+        <br>
+        <p>India has always been a cradle of rich artistic traditions, from ancient sculptures of Khajuraho to classical
+            dances like Bharatanatyam and Kathak. In recent decades, however, a new wave of classical-inspired art has
+            emerged — blending traditional Indian aesthetics with modern techniques and global influences. This "New
+            Classical Art" honors the past while speaking to the present, creating a powerful bridge between heritage
+            and contemporary expression.
+            New Classical Art in India draws inspiration from classical forms such as temple murals, miniature
+            paintings, and sacred geometry, but reinvents them using modern mediums like digital tools, mixed media, and
+            installation art. Artists like Paresh Maity, Seema Kohli, and Arpana Caur exemplify this movement by
+            incorporating mythological themes, Indian motifs, and historical symbolism into works that appeal to today’s
+            audiences. This renaissance is not just visual. In music, new classical fusions combine ragas with Western
+            instrumentation, reaching global listeners. Dance forms like "contemporary Bharatanatyam" reinterpret
+            traditional narratives with modern choreography, ensuring relevance for younger generations.
+            The rise of digital platforms and cultural festivals has also helped this art form reach wider audiences.
+            Institutions such as the India Art Fair, Kochi-Muziris Biennale, and online galleries have provided
+            platforms for these new voices to flourish.</p>
+    </div>
+
+    <div class="footer">
+        <div class="left">
+            <h2><img src="img/logo2.png" alt="">Historica</h2>
+            <br>
+            <p>Flying away on a wing and a prayer. Who the it be? Believe it or not its just me. A man is born he's a
+                man of means. Then along come two they got nothin' but their jeans. But we the got diff'rent strokes
+                Believe it or not its just me.</p>
+        </div>
+        <div class="right">
+            <h1>Explore guide</h1>
+            <br>
+            <div class="pages">
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="index.html">Home</a></div>
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="about.html">About</a>
+                </div>
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="events.html">Events</a>
+                </div>
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="blogs.html">Blogs</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

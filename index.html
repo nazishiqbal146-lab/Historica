@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="shortcut icon" href="img/logo2.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        ::selection {
+            background-color: #000000;
+            color: #fff;
+        }
+
+        nav {
+            z-index: 1;
+            position: fixed;
+            top: 0;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.682);
+            backdrop-filter: blur(2px);
+        }
+
+        nav img {
+            height: 50px;
+        }
+
+        nav h2 {
+            display: flex;
+            align-items: center;
+            font-size: 2rem;
+            color: transparent;
+            -webkit-text-stroke: 1px;
+            -webkit-text-stroke-color: rgb(248, 200, 78);
+        }
+
+        nav ul {
+            height: 100px;
+            width: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            list-style: none;
+        }
+
+        nav ul a {
+            font-size: 15px;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            text-transform: uppercase;
+            padding: 1.5vh 1.5vw;
+            border-radius: 20px;
+            transition: all .5s;
+            border: 2px solid rgb(248, 200, 78);
+        }
+
+        nav ul a:hover {
+            color: rgb(248, 200, 78);
+        }
+
+        .home {
+            background-image: url(img/760289.jpg);
+            background-size: cover;
+            background-position: center;
+            height: 100%;
+            width: 100%;
+        }
+
+        .home p {
+            background-color: gainsboro;
+            width: fit-content;
+            padding: 1vh 1vw;
+            position: relative;
+            top: 180px;
+            border-radius: 2px;
+            height: 30px;
+            text-transform: capitalize;
+            margin: auto;
+            text-align: center;
+        }
+
+        .home h1 {
+            padding: 0 1vw;
+            margin: 28vh 18vw;
+            text-transform: uppercase;
+            color: #fff;
+            background-color: rgba(0, 0, 0, 0.225);
+            backdrop-filter: blur(2px);
+            border-radius: 5px;
+            height: 230px;
+            width: 65%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+
+        .home a {
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #fff;
+            background-color: rgb(250, 193, 4);
+            padding: 2vh 4vw;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 43%;
+            bottom: 25%;
+            transition: all .5s;
+        }
+
+        .home a:hover {
+            background-color: #f6f6f6b0;
+            color: #000000;
+        }
+
+        .home-1 {
+            /* background-color: red; */
+            height: 80%;
+            width: 100%;
+            padding: 16vh 5vw;
+            text-align: center;
+        }
+
+        .home-1 h3 {
+            font-size: 1.8rem;
+        }
+
+        .home-1 p {
+            line-height: 4vh;
+            color: gray;
+        }
+
+        .home-1 i {
+            font-size: 3rem;
+            background-color: rgb(250, 193, 4);
+        }
+
+        .home-1 .card {
+            padding-top: 5vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .home-1 .cards img {
+            height: 100px;
+        }
+
+        .home-1 .cards {
+            cursor: pointer;
+            padding: 1vh .9vw;
+            border: 1px solid rgb(248, 200, 78);
+            filter: brightness(50%);
+            transition: all .5s;
+        }
+
+        .home-1 .cards:hover {
+            filter: brightness(100%);
+        }
+
+        .footer {
+            padding: 5vh 2vw;
+            height: 400px;
+            width: 100%;
+            background-color: #222222;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer p {
+            font-family: 'Times New Roman', Times, serif;
+            color: #b3b0b0;
+            width: 100%;
+            font-size: 1.4rem;
+        }
+
+        .footer h1 {
+            font-weight: lighter;
+            color: rgb(248, 200, 78);
+        }
+
+        .footer h2 {
+            display: flex;
+            align-items: center;
+            font-size: 2rem;
+            color: transparent;
+            -webkit-text-stroke: 1px;
+            -webkit-text-stroke-color: rgb(248, 200, 78);
+        }
+
+        .footer .left {
+            padding: 5vh 4vw;
+            width: 60%;
+        }
+
+        .footer .right {
+            text-align: center;
+            width: 40%;
+            margin: auto;
+        }
+
+        .footer .right a {
+            color: #fff;
+            padding: 1vh 1.5vw;
+            width: fit-content;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 20px;
+            transition: all .5s;
+        }
+
+        .footer .right a:hover {
+            color: rgb(250, 193, 4);
+        }
+
+        .footer .right .pages {
+            width: fit-content;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            line-height: 8vh;
+            text-align: start;
+            padding-left: 2vw;
+        }
+
+        .footer .right .pages i {
+            color: rgb(250, 193, 4);
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h2><img src="img/logo2.png" alt="">Historica</h2>
+        <ul>
+            <a href="index.html">
+                <li>Home</li>
+            </a>
+            <a href="about.html">
+                <li>About Us</li>
+            </a>
+            <a href="events.html">
+                <li>Events</li>
+            </a>
+            <a href="blog.html">
+                <li>Blogs</li>
+            </a>
+            <a href="login.php">
+                <li>Login</li>
+            </a>
+        </ul>
+    </nav>
+
+    <div class="home">
+        <p>The musuem comes with new standard</p>
+        <h1>Historica have many history</h1>
+        <a href="about.html">Continue</a>
+    </div>
+
+    <div class="home-1">
+        <h3>Our Visitor Says</h3>
+        <br>
+        <br>
+        <p>Michael Knight a young loner on a crusade to champion the cause of the innocent. The helpless. The powerless
+            in a world of criminals who above the law. One two three four five six seven eight e curves.</p>
+        <br>
+        <br>
+        <i class="ri-double-quotes-r"></i>
+        <br>
+        <div class="card">
+            <div class="cards">
+                <img src="https://demoxml.com/html/maxmuseum/images/testi-thumb.jpg" alt="">
+            </div>
+            <div class="cards">
+                <img src="https://demoxml.com/html/maxmuseum/images/testi-thumb2.jpg" alt="">
+            </div>
+            <div class="cards">
+                <img src="https://demoxml.com/html/maxmuseum/images/testi-thumb3.jpg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="left">
+            <h2><img src="img/logo2.png" alt="">Historica</h2>
+            <br>
+            <p>Flying away on a wing and a prayer. Who the it be? Believe it or not its just me. A man is born he's a
+                man of means. Then along come two they got nothin' but their jeans. But we the got diff'rent strokes
+                Believe it or not its just me.</p>
+        </div>
+        <div class="right">
+            <h1>Explore guide</h1>
+            <br>
+            <div class="pages">
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="index.html">Home</a></div>
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="about.html">About</a>
+                </div>
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="events.html">Events</a>
+                </div>
+                <div class="page-1"> <i class="ri-eye-line"></i><a href="blog.html">Blogs</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
